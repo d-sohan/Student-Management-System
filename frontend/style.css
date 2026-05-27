@@ -1,0 +1,78 @@
+nav{
+    background-color:rgb(22, 15, 15);
+    text-align: center;
+    padding: 20px;
+   
+}
+nav a{
+    color: white;
+    margin:0 10px;
+}
+h1,h2{
+    text-align: center;
+}
+nav a:hover{
+    color:crimson;
+}
+body{
+    text-align: center;
+}
+.form{
+    width:100%;
+    justify-items: center;
+   
+}
+form{
+    text-align: center;
+    border:10px solid rgb(78, 75, 75);
+    border-radius: 40px;
+    margin-top: 100px;
+    justify-content: center;
+    padding:40px;
+    background-color: rgb(222, 254, 255);
+}
+input{
+    background-color: rgb(255, 255, 255);
+    padding:10px;
+    width:100%;
+    box-sizing:border-box;
+    border-radius: 30px;
+    border:2px solid black;
+}
+input[type="submit"]{
+    width:50%
+}
+.login{
+    width:100%;
+    justify-items: center;
+    font-size:larger;
+}
+.add{
+    font-size:larger;
+    width:100%;
+    justify-items: center;
+    padding:20px;
+}
+table{
+    border-collapse: collapse;
+}
+.table{
+    width:100%;
+    justify-items: center;
+    padding:20px;
+   
+}
+thead{
+    background-color: greenyellow;
+}
+td,tr,th{
+    padding:5px;
+}
+tr:nth-child(even){
+    background-color: rgb(173, 238, 238);
+}
+.edit{
+    width:50%;
+    margin-left: 500px;
+}
+
